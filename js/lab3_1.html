@@ -1,0 +1,42 @@
+<!DOCTYPE HTML>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Група ПП-25 _ Антіпова Софія _ Завдання 3.1</title>
+</head>
+<body>
+<h1>🍫 Сьогоднішня дата - виробництво продукції</h1>
+<script>
+    "use strict";
+    let today = new Date();
+    let dayNumber = today.getDay();
+    let date = today.getDate();
+    let month = today.getMonth() + 1;
+    let year = today.getFullYear();
+
+    let dayName;
+
+    if (dayNumber === 0) {
+        dayName = "Неділя - вихідний, виробництво не працює";
+    } else if (dayNumber === 1) {
+        dayName = "Понеділок - виробництво молочного шоколаду";
+    } else if (dayNumber === 2) {
+        dayName = "Вівторок - виробництво чорного шоколаду";
+    } else if (dayNumber === 3) {
+        dayName = "Середа - виробництво білого шоколаду";
+    } else if (dayNumber === 4) {
+        dayName = "Четвер - виробництво шоколадних цукерок";
+    } else if (dayNumber === 5) {
+        dayName = "П'ятниця - виробництво шоколадних батончиків";
+    } else {
+        dayName = "Субота - вихідний, виробництво не працює";
+    }
+
+    let fullInfo = date + "." + month + "." + year + " - " + dayName;
+
+    alert("Сьогодні: " + fullInfo);
+
+    document.write("<h2>" + fullInfo + "</h2>");
+</script>
+</body>
+</html>

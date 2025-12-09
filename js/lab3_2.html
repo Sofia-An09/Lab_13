@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Група ПП-25 _ Антіпова Софія _ Завдання 3.2</title>
+</head>
+<body>
+<h1>🍫 Термін придатності шоколадки </h1>
+<script>
+    "use strict";
+    let today = new Date();
+    let expiryDate = new Date(today.getFullYear(), today.getMonth(), today.getDate() + 30);
+
+    const day = 86400000;
+    const hour = 3600000;
+    const minute = 60000;
+
+    let time = expiryDate.getTime() - today.getTime();
+    let days = Math.floor(time / day);
+    let hours = Math.floor((time - days * day) / hour);
+    let minutes = Math.floor((time - days * day - hours * hour) / minute);
+
+    let str = days + " днів, " + hours + " годин, " + minutes + " хвилин.";
+
+    alert("До закінчення терміну придатності шоколаду залишилося: " + str);
+
+    document.write("<h2>До закінчення терміну придатності залишилося:</h2>");
+    document.write("<p style='font-size: 24px; color: brown;'>" + str + "</p>");
+    document.write("<p>Дата виробництва: " + today.toLocaleDateString('uk-UA') + "</p>");
+    document.write("<p>Термін придатності до: " + expiryDate.toLocaleDateString('uk-UA') + "</p>");
+</script>
+</body>
+</html>

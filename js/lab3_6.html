@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Група ПП-25 _ Антіпова Софія _ Завдання 3.6</title>
+</head>
+<body>
+<h1>🍫 Розрахунок цін з різними знижками </h1>
+<script>
+    "use strict";
+    // Різні типи знижок
+    function discount_10_per(price) {
+        return price * 0.10; // 10% знижка
+    }
+
+    function discount_20_per(price) {
+        return price * 0.20; // 20% знижка
+    }
+
+    // Функція розрахунку фінальної ціни зі знижкою
+    function finalPrice(price, discountFunc) {
+        let discount = discountFunc(price);
+        return price - discount;
+    }
+
+    let chocolatePrice = 100; // ціна шоколадки
+
+    document.write("<h2>🍫 ChocoFox - Ціни зі знижками</h2>");
+    document.write("<p>Звичайна ціна: " + chocolatePrice, " грн</p>");
+
+    let price1 = finalPrice(chocolatePrice, discount_10_per);
+    document.write("<p>Ціна зі знижкою 10%: ", price1, " грн</p>");
+
+    let price2 = finalPrice(chocolatePrice, discount_20_per);
+    document.write("<p>Ціна зі знижкою 20%: ", price2, " грн</p>");
+</script>
+</body>
+</html>

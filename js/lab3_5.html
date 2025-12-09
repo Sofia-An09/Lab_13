@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Група ПП-25 _ Антіпова Софія _ Завдання 3.5</title>
+</head>
+<body>
+<h1>🍫 Колекція виробів та пропозиції </h1>
+<script>
+    "use strict";
+    // Функція виведення тексту з розміром шрифту за замовчуванням
+    function printText(txt, size = 14) {
+        document.write(`<div style="font-size:${size}pt">${txt}</div>`);
+    }
+    // Функція виведення інформації про шоколад з кольором за замовчуванням
+    function showChocolate(name, price, color = "#712216") {
+        document.write(`<div style="color:${color}; font-weight:bold;">🍫 ${name} - ${price} грн</div>`);
+    }
+
+    printText("🦊 Каталог шоколадних виробів ChocoFox", 28);
+    printText("<p>Преміум колекція шоколаду", 18);
+
+    showChocolate("Міні-коники", 20, "#ED9200");
+    showChocolate("Шоколадна ялинка", 120);
+    showChocolate("Різдвяний віночок", 250);
+
+    printText("<p>Спеціальні пропозиції:", 16);
+    printText("Знижка 20% на замовлення від 500 грн");
+    printText("Безкоштовна доставка по Львову");
+
+    printText("<p>Контакти", 10);
+    printText("тел: +380 67 123 4567", 10);
+</script>
+</body>
+</html>

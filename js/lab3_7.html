@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Група ПП-25 _ Антіпова Софія _ Завдання 3.7</title>
+</head>
+<body>
+<h1>🍫 Розрахунок вартості шоколадки </h1>
+<script>
+    "use strict";
+    let quantity = 10;
+    // Функція розрахунку вартості
+    function calculateTotal(amount, price) {
+        return amount * price;
+    }
+    // Присвоюємо функцію змінній
+    let calc = calculateTotal;
+    document.write("Кількість шоколадок: " + quantity + "<br>");
+    document.write("Ціна за одиницю: 65 грн<br>");
+    // Викликаємо функцію через змінну
+    let total = calc(quantity, 65);
+    document.write("Загальна сума: " + total + " грн<br>");
+    // Виводимо код функції
+    document.write("<br>Код функції:<br>" + calculateTotal);
+</script>
+</body>
+</html>

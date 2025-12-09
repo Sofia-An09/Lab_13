@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Група ПП-25 _ Антіпова Софія _ Завдання 3.4</title>
+</head>
+<body>
+<h1>🍫 Розрахунок замовлення </h1>
+<script>
+    "use strict";
+    // Функція розрахунку загальної вартості
+    function CalculateTotal(price, quantity) {
+        return price * quantity;
+    }
+
+    // Функція розрахунку вартості зі знижкою
+    function ApplyDiscount(total, discount) {
+        return total - (total * discount / 100);
+    }
+
+    document.write("🍫 Розрахунок замовлення:<br><br>");
+
+    // Приклад 1: пряме звертання з числами
+    document.write("1 шоколадка × 85 грн = ", CalculateTotal(85, 1), " грн<br>");
+
+    // Приклад 2: використання змінних
+    let chocolatePrice = 75;
+    let quantity = 5;
+    document.write(quantity + " шоколадок × " + chocolatePrice + " грн = ",
+        CalculateTotal(chocolatePrice, quantity), " грн<br><br>");
+
+    // Приклад 3: розрахунок зі знижкою
+    let orderTotal = CalculateTotal(95, 10);
+    let discount = 15;
+    document.write("Замовлення на 10 преміум шоколадок: ", orderTotal, " грн<br>");
+    document.write("Знижка " + discount, "%: ", ApplyDiscount(orderTotal, discount), " грн<br><br>");
+
+    document.write("🦊 Дякуємо за замовлення в ChocoFox!");
+</script>
+</body>
+</html>

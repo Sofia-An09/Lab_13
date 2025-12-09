@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Група ПП-25 _ Антіпова Софія _ Завдання 3.8</title>
+</head>
+<body>
+<h1>🍫 Розрахунок суми ціни замовлення </h1>
+<script>
+    "use strict";
+    // Функція приймає будь-яку кількість цін
+    function sumPrices() {
+        let sum = 0;
+        document.write("Кількість товарів: " + arguments.length + "<br>");
+        document.write("Ціни: ");
+
+        for (let i = 0; i < arguments.length; i++) {
+            sum += arguments[i];
+            document.write(arguments[i] + " грн ");
+        }
+        return sum;
+    }
+    document.write("<h3>Замовлення 1:</h3>");
+    let order1 = sumPrices(65, 85);
+    document.write("<br>Разом: " + order1 + " грн<br>");
+
+    document.write("<h3>Замовлення 2:</h3>");
+    let order2 = sumPrices(45, 75, 95, 120);
+    document.write("<br>Разом: " + order2 + " грн");
+</script>
+</body>
+</html>
